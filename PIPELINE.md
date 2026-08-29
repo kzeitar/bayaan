@@ -38,7 +38,7 @@ The forward path is the default. Dotted arrows are the realistic exceptions: a s
 ## The stages
 
 ### 1. Brainstorm & scope
-Decide what the article actually is before writing a word: audience, purpose, and which Diátaxis quadrant it lives in (tutorial / how-to / reference / explanation). Mixing quadrants in one doc is the most common structural mistake Diátaxis exists to prevent. Equivalent to "prewriting" in the classical model and "discover" in GOV.UK's content-design process. A human call, no tooling automates this one.
+Decide what the article actually is before writing a word: audience, purpose, and which Diátaxis quadrant it lives in (tutorial / how-to / reference / explanation). Mixing quadrants in one doc is the most common structural mistake Diátaxis exists to prevent. Equivalent to "prewriting" in the classical model and "discover" in GOV.UK's content-design process. The audience/purpose/quadrant decision itself stays a human call; `product-brainstorming` (see [Tooling](#tooling)) is there to stress-test a raw idea beforehand, not to make the decision for you.
 
 ### 2. Research & outline
 Gather source material, verify prerequisites, produce a section outline. Maps to doc-coauthoring's "Context Gathering" stage and the "research & information gathering" step in the standard technical-writing breakdown.
@@ -82,7 +82,7 @@ Skill availability drifts. Repos rename or remove skills over time (this table a
 
 | Stage | Skill | Source | Status |
 |---|---|---|---|
-| 1 | n/a | n/a | Audience, purpose, and Diátaxis quadrant are a human judgment call; no tooling replaces that |
+| 1 | `product-brainstorming` | `anthropics/knowledge-work-plugins` | Installed. PM-flavored (problem exploration, divergent ideation, assumption-testing) but the mechanics transfer: use it to probe a raw idea before committing to audience, purpose, and Diátaxis quadrant, which remain a human decision it only informs |
 | 1, 2 | `last30days` | `mvanhorn/last30days-skill` | Installed. Pulls what people are currently saying about a topic across Reddit, X, YouTube, HN, GitHub, and the web, useful for checking a topic is current before scoping it and for grounding research in live discourse |
 | 2, 4, 6 | `doc-coauthoring` | `anthropics/skills` | Installed |
 | 1, 4, 9 | `technical-writing` | `cursor/plugins` | Installed |
