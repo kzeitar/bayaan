@@ -8,6 +8,8 @@ This repo doesn't contain an article-writing tool. It's the pipeline definition 
 
 Clone the repo. The skills this pipeline depends on live in `.claude/skills/` and `.agents/skills/`, committed to this repo, so nothing needs to be installed to start using them.
 
+In Claude Code, run `/write-article [topic]` to start a new article or resume one in progress. It re-reads PIPELINE.md and states the current stage before proceeding, so a long session can't quietly drift onto the wrong stage.
+
 To see what each skill does and which pipeline stage it covers, see the [Tooling table](./PIPELINE.md#tooling) in PIPELINE.md.
 
 ## Updating skills

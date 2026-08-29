@@ -24,6 +24,8 @@ Never hand-write or hand-download a skill directly into `.claude/skills/` or `.a
 
 ## Working an article
 
+Use `/write-article [topic]` to start a new article or resume one already in progress; it forces a re-read of PIPELINE.md and a stated stage before proceeding, rather than trusting whatever stage the conversation drifted to.
+
 Work through the stages in PIPELINE.md's order, one at a time.
 
 - Don't skip stage 5 (fact-check) before stage 7 (unslop). Verifying a claim after the prose has been rewritten risks the rewrite silently changing what was verified.

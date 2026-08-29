@@ -1,0 +1,15 @@
+---
+description: Start or resume the bayaan article pipeline (see PIPELINE.md), anchored on the correct stage.
+argument-hint: [topic, or leave blank to resume an in-progress article]
+---
+
+Re-read [PIPELINE.md](../../PIPELINE.md) now, in full, before doing anything else. Don't rely on memory of it from earlier in this conversation.
+
+Topic/state given: $ARGUMENTS
+
+- If that's a new topic (or no article is in progress in this conversation): start at stage 1 (brainstorm & scope). Don't jump ahead to drafting or research.
+- If an article is already in progress: identify which stage the draft is actually at by re-checking what's been done, not by assuming the last stage mentioned is the current one, then resume from there.
+
+Before proceeding, state out loud: the current stage number and name, and why you believe that's the correct stage (what prior stages are actually done, not assumed). Then check the [Tooling table](../../PIPELINE.md#tooling) for the skill that backs this stage and invoke it, or do it directly if the stage is marked `n/a`.
+
+Do not skip stage 3 (verify code) before stage 4 (draft), and do not skip stage 5 (fact-check) before stage 7 (unslop) — see CLAUDE.md for why. If you find either was skipped, stop and go back rather than continuing forward.
