@@ -32,7 +32,7 @@ Work through the stages in PIPELINE.md's order, one at a time.
 - Don't skip stage 3 (verify code) before stage 4 (draft). Drafting prose around unverified code produces the exact fabrication problem fact-checking exists to catch later.
 - If a loop-back condition in the [diagram](./PIPELINE.md#pipeline-at-a-glance) triggers (structural rework, missing source, changed dependency), go back to the stage the diagram points to instead of pushing forward with a broken draft.
 
-For each stage, check the [Tooling table](./PIPELINE.md#tooling) for the installed skill that covers it and invoke it. Stages marked `n/a` are human judgment calls. Do those directly; don't force a skill onto them.
+For each stage, check the [Tooling table](./PIPELINE.md#tooling) for the installed skill(s) that cover it and invoke them. Stages marked `n/a` are human judgment calls. Do those directly; don't force a skill onto them. Where a stage lists more than one skill, the table's Status column states each one's role and invocation order; don't assume row order is invocation order.
 
 ## Stage 6: reader testing
 

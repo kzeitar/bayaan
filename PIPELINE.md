@@ -80,12 +80,14 @@ Publish through review, not directly: docs-as-code practice runs documentation t
 
 Skill availability drifts. Repos rename or remove skills over time (this table already reflects one such case). Re-verify a skill still exists under a given name before depending on it; don't take this table as permanently accurate.
 
+When a stage lists more than one skill, don't assume row order is invocation order: the Status column states each skill's specific role within the stage and, where it matters, the order to invoke them in.
+
 | Stage | Skill | Source | Status |
 |---|---|---|---|
-| 1 | `product-brainstorming` | `anthropics/knowledge-work-plugins` | Installed. PM-flavored (problem exploration, divergent ideation, assumption-testing) but the mechanics transfer: use it to probe a raw idea before committing to audience, purpose, and Diátaxis quadrant, which remain a human decision it only informs |
-| 1, 2 | `last30days` | `mvanhorn/last30days-skill` | Installed. Pulls what people are currently saying about a topic across Reddit, X, YouTube, HN, GitHub, and the web, useful for checking a topic is current before scoping it and for grounding research in live discourse |
+| 1 | `product-brainstorming` | `anthropics/knowledge-work-plugins` | Installed. Invoke first. PM-flavored (problem exploration, divergent ideation, assumption-testing) but the mechanics transfer: use it to probe a raw idea before committing to audience, purpose, and Diátaxis quadrant, which remain a human decision it only informs |
+| 1, 2 | `last30days` | `mvanhorn/last30days-skill` | Installed. Stage 1: invoke second, optionally, to check a candidate topic is still current before finalizing scope. Stage 2: also used for grounding research in live discourse. Pulls what people are currently saying about a topic across Reddit, X, YouTube, HN, GitHub, and the web |
 | 2, 4, 6 | `doc-coauthoring` | `anthropics/skills` | Installed |
-| 1, 4, 9 | `technical-writing` | `cursor/plugins` | Installed |
+| 1, 4, 9 | `technical-writing` | `cursor/plugins` | Installed. Stage 1: invoke last, as the reference for classifying the Diátaxis quadrant (its first layer is literally "what kind of document is this"), not as a separate brainstorming step. `disable-model-invocation: true` in its frontmatter: it never auto-triggers on relevance, only explicit invocation works |
 | 3 | `verify-this` | `cursor/plugins` | Installed |
 | 3 | `deslop` | `cursor/plugins` | Installed |
 | 5 | `blog-factcheck` | `agricidaniel/claude-blog` | Installed. Extracts load-bearing claims, verifies cited URLs (SSRF-safe fetch, T1-T5 source tiering, echo-cluster detection), scores confidence |
